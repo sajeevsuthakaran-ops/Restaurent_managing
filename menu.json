@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Pizza",
+        "price": 20
+    },
+    {
+        "name": "Burger",
+        "price": 10
+    },
+    {
+        "name": "Pasta",
+        "price": 25
+    },
+    {
+        "name": "Salad",
+        "price": 15
+    },
+    {
+        "name": "Soft Drink",
+        "price": 5
+    }
+]
